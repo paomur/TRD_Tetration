@@ -1,0 +1,1145 @@
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.10.20)  28 OCT 2026 19:58
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./main.tex
+(main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/extsizes\extarticle.cls
+Document Class: extarticle 1996/10/08 v1.0 Non Standard LaTeX document class
+(C:\Program Files\MiKTeX\tex/latex/base\size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+(C:\Program Files\MiKTeX\tex/latex/base\exscale.sty
+Package: exscale 2025/06/05 v2.1i Standard LaTeX package exscale
+LaTeX Font Info:    Redeclaring symbol font `largesymbols' on input line 57.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/cmex/m/n on input line 57.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/cmex/m/n on input line 57.
+\big@size=\dimen148
+)
+\c@part=\count271
+\c@section=\count272
+\c@subsection=\count273
+\c@subsubsection=\count274
+\c@paragraph=\count275
+\c@subparagraph=\count276
+\c@figure=\count277
+\c@table=\count278
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen149
+)
+(C:\Program Files\MiKTeX\tex/latex/fontspec\fontspec.sty
+(C:\Program Files\MiKTeX\tex/latex/l3packages/xparse\xparse.sty
+(C:\Program Files\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2025-12-24 L3 programming layer (loader) 
+
+(C:\Program Files\MiKTeX\tex/latex/l3backend\l3backend-xetex.def
+File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
+\g__graphics_track_int=\count279
+\g__pdfannot_backend_int=\count280
+\g__pdfannot_backend_link_int=\count281
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+
+(C:\Program Files\MiKTeX\tex/latex/fontspec\fontspec-xetex.sty
+Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count282
+\l__fontspec_language_int=\count283
+\l__fontspec_strnum_int=\count284
+\l__fontspec_tmp_int=\count285
+\l__fontspec_tmpa_int=\count286
+\l__fontspec_tmpb_int=\count287
+\l__fontspec_tmpc_int=\count288
+\l__fontspec_em_int=\count289
+\l__fontspec_emdef_int=\count290
+\l__fontspec_strong_int=\count291
+\l__fontspec_strongdef_int=\count292
+\l__fontspec_tmpa_dim=\dimen150
+\l__fontspec_tmpb_dim=\dimen151
+\l__fontspec_tmpc_dim=\dimen152
+
+(C:\Program Files\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(C:\Program Files\MiKTeX\tex/latex/fontspec\fontspec.cfg)))
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(C:\Program Files\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count293
+\Gm@cntv=\count294
+\c@Gm@tempcnt=\count295
+\Gm@bindingoffset=\dimen153
+\Gm@wd@mp=\dimen154
+\Gm@odd@mp=\dimen155
+\Gm@even@mp=\dimen156
+\Gm@layoutwidth=\dimen157
+\Gm@layoutheight=\dimen158
+\Gm@layouthoffset=\dimen159
+\Gm@layoutvoffset=\dimen160
+\Gm@dimlist=\toks18
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Program Files\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count296
+\lst@gtempboxa=\box53
+\lst@token=\toks19
+\lst@length=\count297
+\lst@currlwidth=\dimen161
+\lst@column=\count298
+\lst@pos=\count299
+\lst@lostspace=\dimen162
+\lst@width=\dimen163
+\lst@newlines=\count300
+\lst@lineno=\count301
+\lst@maxwidth=\dimen164
+
+(C:\Program Files\MiKTeX\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count302
+\lst@skipnumbers=\count303
+\lst@framebox=\box54
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks20
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen165
+))
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen166
+)
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count304
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count305
+\leftroot@=\count306
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count307
+\DOTSCASE@=\count308
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box55
+\strutbox@=\box56
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen167
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count309
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count310
+\dotsspace@=\muskip17
+\c@parentequation=\count311
+\dspbrk@lvl=\count312
+\tag@help=\toks22
+\row@=\count313
+\column@=\count314
+\maxfields@=\count315
+\andhelp@=\toks23
+\eqnshift@=\dimen168
+\alignsep@=\dimen169
+\tagshift@=\dimen170
+\tagwidth@=\dimen171
+\totwidth@=\dimen172
+\lineht@=\dimen173
+\@envbody=\toks24
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:\Program Files\MiKTeX\tex/latex/tools\multicol.sty
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count316
+\mult@box=\box57
+\multicol@leftmargin=\dimen174
+\c@unbalance=\count317
+\c@collectmore=\count318
+\doublecol@number=\count319
+\multicoltolerance=\count320
+\multicolpretolerance=\count321
+\full@width=\dimen175
+\page@free=\dimen176
+\premulticols=\dimen177
+\postmulticols=\dimen178
+\multicolsep=\skip54
+\multicolbaselineskip=\skip55
+\partial@page=\box58
+\last@line=\box59
+\mc@boxedresult=\box60
+\maxbalancingoverflow=\dimen179
+\mult@rightbox=\box61
+\mult@grightbox=\box62
+\mult@firstbox=\box63
+\mult@gfirstbox=\box64
+\@tempa=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\@tempa=\box99
+\@tempa=\box100
+\c@minrows=\count322
+\c@columnbadness=\count323
+\c@finalcolumnbadness=\count324
+\last@try=\dimen180
+\multicolovershoot=\dimen181
+\multicolundershoot=\dimen182
+\mult@nat@firstbox=\box101
+\colbreak@box=\box102
+\mc@col@check@num=\count325
+\g__mc_curr_col_int=\count326
+)
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip56
+\f@nch@offset@elh=\skip57
+\f@nch@offset@erh=\skip58
+\f@nch@offset@olh=\skip59
+\f@nch@offset@orh=\skip60
+\f@nch@offset@elf=\skip61
+\f@nch@offset@erf=\skip62
+\f@nch@offset@olf=\skip63
+\f@nch@offset@orf=\skip64
+\f@nch@height=\skip65
+\f@nch@footalignment=\skip66
+\f@nch@widthL=\skip67
+\f@nch@widthC=\skip68
+\f@nch@widthR=\skip69
+\@temptokenb=\toks26
+)
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip70
+\enit@outerparindent=\dimen183
+\enit@toks=\toks27
+\enit@inbox=\box103
+\enit@count@id=\count327
+\enitdp@description=\count328
+)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/gettitlestring\gettitlestring
+.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+ (C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count329
+) (C:\Program Files\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count330
+)
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen184
+\Hy@linkcounter=\count331
+\Hy@pagecounter=\count332
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+)
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count333
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count334
+
+(C:\Program Files\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen185
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count335
+\Field@Width=\dimen186
+\Fld@charsize=\dimen187
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count336
+\c@Item=\count337
+\c@Hfootnote=\count338
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2025-07-12 v7.01o Hyperref driver for XeTeX
+\pdfm@box=\box104
+\c@Hy@AnnotLevel=\count339
+\HyField@AnnotCount=\count340
+\Fld@listcount=\count341
+\c@bookmark@seq@number=\count342
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.s
+ty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/generic/uniquecounter\uniquecounter.s
+ty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip71
+) (C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/lastpage\lastpage.sty
+Package: lastpage 2025/08/14 v2.1h lastpage: 2.09 or 2e? (HMM)
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/lastpage\lastpage2e.sty
+Package: lastpage2e 2025/08/14 v2.1h Decide which 2e lastpage version to use (H
+MM)
+
+(C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/lastpage\lastpagemodern.sty
+Package: lastpagemodern 2025-08-14 v2.1h Refers to last page's name (HMM; JPG)
+\c@lastpagecount=\count343
+) 
+)) (C:\Users\N-so\AppData\Roaming\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box105
+\beforetitleunit=\skip72
+\aftertitleunit=\skip73
+\ttl@plus=\dimen188
+\ttl@minus=\dimen189
+\ttl@toksa=\toks28
+\titlewidth=\dimen190
+\titlewidthlast=\dimen191
+\titlewidthfirst=\dimen192
+)
+
+Package fontspec Info: 
+(fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
+(fontspec)             New Roman' with options [Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;+smcp;mapping=tex-tex
+t;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: <->"Times
+(fontspec)             New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;+smcp;mapping=tex-
+text;"
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Consolas(0)' created for font 'Consolas'
+(fontspec)             with options
+(fontspec)             [WordSpace={1,0,0},HyphenChar=None,PunctuationSpace=Word
+Space].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"Consolas/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"Consolas/B/OT:script=latn;language=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"Consolas/I/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"Consolas/BI/OT:script=latn;language=dflt;"
+
+
+(icpc-trd.aux)
+\openout1 = `icpc-trd.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 64.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 64.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 64.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 64.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 64.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 64.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 64.
+LaTeX Font Info:    Redeclaring math accent \check on input line 64.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 64.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 64.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 64.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 64.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 64.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 6
+4.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 64.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
+64.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
+input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
+ 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
+64.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/m/n on input line 64.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
+input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
+e 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/b/n on input line 64.
+
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(89.62709pt, 418.25368pt, 89.6271pt)
+* v-part:(T,H,B)=(101.40665pt, 591.5302pt, 152.11pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=526.37598pt
+* \textheight=711.3189pt
+* \oddsidemargin=-36.135pt
+* \evensidemargin=17.3571pt
+* \topmargin=-36.135pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=57.0pt
+* \marginparsep=11.0pt
+* \columnsep=72.26999pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+\c@lstlisting=\count344
+Package hyperref Info: Link coloring OFF on input line 64.
+(icpc-trd.out) (icpc-trd.out)
+\@outlinefile=\write3
+\openout3 = `icpc-trd.out'.
+
+ (icpc-trd.toc
+LaTeX Font Info:    Trying to load font information for U+msa on input line 2.
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 2.
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+))
+\tf@toc=\write4
+\openout4 = `icpc-trd.toc'.
+
+ (contents.tex
+(C:\Program Files\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 2.
+
+(src/01.Template/template.cpp) [1
+
+] (src/02.strings/01.trie.cpp)
+(src/02.strings/02.prefix_function.cpp) (src/02.strings/03.z_function.cpp)
+(src/03.tricks/01.hanoi.cpp [2]) (src/03.tricks/02.bits.cpp [3])
+(src/03.tricks/03.roma.cpp) (src/03.tricks/04.binary_lifting.cpp [4])
+(src/04.graphs/01.dijkstra.cpp) (src/04.graphs/02.bfs01.cpp)
+(src/04.graphs/03.bfs0k.cpp) (src/04.graphs/04.dag_paths.cpp) [5]
+(src/04.graphs/05.bellman_ford.cpp) (src/04.graphs/06.floyd.cpp)
+(src/04.graphs/07.dsu.cpp) (src/04.graphs/08.kruskal.cpp)
+(src/04.graphs/09.prim.cpp [6]) (src/04.graphs/10.lca.cpp)
+(src/04.graphs/11.scc.cpp) (src/04.graphs/12.cycle_undirected.cpp)
+(src/04.graphs/13.cycle_directed.cpp [7]) (src/05.Number-Theory/01.gcd.cpp)
+(src/05.Number-Theory/02.binpow.cpp) (src/05.Number-Theory/03.barret.cpp)
+(src/05.Number-Theory/04.muller-ro-pollard.cpp [8])
+(src/05.Number-Theory/05.linear_sieve.cpp) [9] (src/05.Number-Theory/06.crt.cpp
+) (src/05.Number-Theory/07.other-fast.cpp) (src/06.DP/01.back-pack.cpp [10])
+(src/06.DP/02.NVP.cpp) (src/06.DP/03.nonclasic-backpacks.cpp
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 2--3
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 4--5
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 19--20
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 21--22
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 41--42
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 43--44
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 69--70
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 71--72
+[][] 
+ []
+
+[11]
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 101--102
+[][] 
+ []
+
+
+Overfull \hbox (85.4431pt too wide) in paragraph at lines 103--104
+[][] 
+ []
+
+) (src/06.DP/04.matrix.cpp) (src/06.DP/05.digit.cpp)
+(src/07.Segment_tree/01.Lazy.cpp [12]) (src/07.Segment_tree/02.Not_lazy.cpp
+[13]) (src/08.Geometry/01.formulas.cpp
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 40--41
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 42--44
+[][] 
+ []
+
+[14]) (src/09.Other/01.grandy.cpp
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 1--2
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 3--5
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 10--11
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 13--14
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 18--19
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 22--23
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 26--27
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 30--31
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 36--37
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 40--41
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 45--46
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 47--48
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 60--61
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 62--63
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 76--77
+[][] 
+ []
+
+)
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 79--46
+[][] 
+ []
+
+(src/09.Other/02.reccur.cpp
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 1--2
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 4--6
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 6--7
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 8--9
+[][] 
+ []
+
+[15]
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 18--19
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 21--23
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 36--37
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 38--39
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 45--46
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 48--49
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 72--73
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 74--75
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 89--90
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 91--92
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 110--111
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 112--113
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 130--131
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 132--133
+[][] 
+ []
+
+[16]
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 152--153
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 154--155
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 175--176
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 177--178
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 192--193
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 194--195
+[][] 
+ []
+
+) (src/09.Other/03.comb.cpp
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 1--2
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 4--7
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 7--8
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 9--11
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 11--12
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 13--14
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 31--32
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 33--34
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 59--60
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 61--62
+[][] 
+ []
+
+[17]
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 71--72
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 73--74
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 84--85
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 86--87
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 96--97
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 98--99
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 108--109
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 110--112
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 112--113
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 114--115
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 123--124
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 125--126
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 143--144
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 145--146
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 167--168
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 169--171
+[][] 
+ []
+
+[18]
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 202--203
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 204--205
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 216--217
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 218--220
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 278--279
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 280--281
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 288--289
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 290--291
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 301--302
+[][] 
+ []
+
+
+Overfull \hbox (23.86497pt too wide) in paragraph at lines 303--304
+[][] 
+ []
+
+[19]) (src/09.Other/04.pref2d.cpp) (src/09.Other/05.fenwick.cpp)
+(src/09.Other/06.sparse-table.cpp)) [20]
+
+enddocument/afterlastpage (AED): lastpage setting LastPage.
+(icpc-trd.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+Package rerunfilecheck Info: File `icpc-trd.out' has not changed.
+(rerunfilecheck)             Checksum: C35CC419F4EF1FF2AE2482245654F547;4803.
+ ) 
+Here is how much of TeX's memory you used:
+ 15500 strings out of 402986
+ 286550 string characters out of 5452849
+ 1976698 words of memory out of 5000000
+ 43903 multiletter control sequences out of 15000+600000
+ 630068 words of font info for 85 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 73i,12n,93p,265b,2226s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on icpc-trd.pdf (20 pages).
